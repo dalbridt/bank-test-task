@@ -2,11 +2,6 @@
 # application.yml — главный конфигурационный файл Spring Boot.
 
 spring:
-  datasource:
-    url: jdbc:postgresql://db:5432/bankdb
-    username: admin
-    password: secret
-    driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
       ddl-auto: none
